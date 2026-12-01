@@ -7,13 +7,13 @@ Final Year Project, BS Artificial Intelligence, University of Central Punjab (UC
 ## Team
 - Ali Zaman (L1F23BSAI0042): Fake news module,Flask API UI,PDF report
 - M Mustafa (L1F23BSAI0103): Deepfake video module, UI
-- Zainab (L1F23BSAI0084): Scrum Master,image module, PDF report, history log
+- Zainab (L1F23BSAI0084): image module, PDF report, history log
 
 Supervisor: Mam Iqra Tariq
 
 ## Folders
 - text-model, image-model, video-model: the three detectors
-- backend, frontend: Flask API and Streamlit app
+- backend, frontend: Flask API 
 - data_processing: cleaning, frame extraction, splitting
 - tests: PyTest unit tests
 - notebooks: Colab/Kaggle notebooks
