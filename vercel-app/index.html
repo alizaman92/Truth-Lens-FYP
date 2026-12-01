@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0B0A1A" />
+    <meta name="description" content="TruthLens helps you review news, images, and videos with clear demo checks." />
+    <title>TruthLens — Think. Verify. Trust.</title>
+    <style>
+      * { box-sizing: border-box; }
+      html, body, #root { margin: 0; min-height: 100%; background: #0B0A1A; }
+      .boot-loader { position: fixed; inset: 0; z-index: 999999; display: grid; place-items: center; overflow: hidden; background: radial-gradient(ellipse at 50% 45%, rgba(39,28,91,.58), transparent 52%), #0B0A1A; color: #F8F6FF; font-family: Inter, Arial, sans-serif; transition: opacity .36s ease, visibility .36s ease; }
+      .boot-loader::before { content: ""; position: absolute; inset: 0; opacity: .36; background-image: linear-gradient(rgba(42,40,75,.24) 1px, transparent 1px), linear-gradient(90deg,rgba(42,40,75,.24) 1px,transparent 1px); background-size: 40px 40px; mask-image: radial-gradient(ellipse at center,#000 10%,transparent 78%); }
+      .boot-loader.done { opacity: 0; visibility: hidden; }
+      .boot-inner { position: relative; display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 24px; text-align: center; }
+      .boot-mark { position: relative; display: grid; place-items: center; width: 142px; height: 142px; }
+      .boot-shield { position: relative; z-index: 2; width: 92px; height: 102px; filter: drop-shadow(0 0 15px rgba(116,80,255,.62)); animation: boot-float 2.7s ease-in-out infinite; }
+      .boot-eye { transform-box: fill-box; transform-origin: center; animation: boot-gaze 2.25s ease-in-out infinite; }
+      .boot-lid { transform-box: fill-box; transform-origin: center; transform: scaleY(0); animation: boot-blink 2.4s ease-in-out infinite; }
+      .boot-orbit { position: absolute; width: 126px; height: 44px; border: 1px solid rgba(89,93,255,.48); border-radius: 50%; box-shadow: 0 0 15px rgba(80,69,255,.2); animation: boot-orbit 5s linear infinite; }
+      .boot-orbit.two { width: 112px; height: 54px; border-color: rgba(199,125,255,.27); animation-duration: 7s; animation-direction: reverse; }
+      .boot-brand { font-size: 12px; font-weight: 800; letter-spacing: .28em; }
+      .boot-caption { color: #A8A5BE; font-size: 13px; }
+      .boot-track { width: 154px; height: 3px; margin-top: 3px; overflow: hidden; border-radius: 99px; background: rgba(164,137,255,.18); }
+      .boot-track i { display: block; width: 38%; height: 100%; border-radius: inherit; background: linear-gradient(90deg,#A855F7,#00B4FF); box-shadow: 0 0 10px rgba(139,92,246,.8); animation: boot-progress 1.15s ease-in-out infinite; }
+      @keyframes boot-float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+      @keyframes boot-gaze { 0%,16%,100% { transform: translate(0,0); } 28%,39% { transform: translate(-3px,1px); } 51%,61% { transform: translate(3px,-1px); } 73%,83% { transform: translate(0,1px); } }
+      @keyframes boot-blink { 0%,34%,37%,100% { transform: scaleY(0); } 35%,36% { transform: scaleY(1); } }
+      @keyframes boot-orbit { to { rotate: 360deg; } }
+      @keyframes boot-progress { 0% { transform: translateX(-110%); } 100% { transform: translateX(370%); } }
+      @media (prefers-reduced-motion: reduce) { .boot-loader *, .boot-loader::before { animation-duration: .01ms !important; animation-iteration-count: 1 !important; } }
+    </style>
+  </head>
+  <body>
+    <div class="boot-loader" id="boot-loader" role="status" aria-live="polite" aria-label="Loading TruthLens">
+      <div class="boot-inner"><div class="boot-mark" aria-hidden="true">
+        <span class="boot-orbit"></span><span class="boot-orbit two"></span>
+        <svg class="boot-shield" viewBox="0 0 100 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs><linearGradient id="boot-gradient" x1="13" y1="8" x2="88" y2="100"><stop stop-color="#C77DFF"/><stop offset="1" stop-color="#00B4FF"/></linearGradient></defs>
+          <path d="M50 5 9 20v31c0 26 18 43 41 54 23-11 41-28 41-54V20L50 5Z" fill="#10142F" stroke="url(#boot-gradient)" stroke-width="5"/>
+          <path d="M50 36C35 36 22 50 22 50s13 14 28 14 28-14 28-14-13-14-28-14Z" stroke="#D08BFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          <g class="boot-eye"><circle cx="50" cy="50" r="8" fill="#C77DFF"/><circle cx="47" cy="47" r="2" fill="#FFF" opacity=".9"/></g>
+          <path class="boot-lid" d="M22 50c8-1 17-1 28-1s20 0 28 1" stroke="#10142F" stroke-width="25" stroke-linecap="round"/>
+        </svg>
+      </div><div class="boot-brand">TRUTHLENS</div><div class="boot-caption">Checking the signal…</div><div class="boot-track"><i></i></div></div>
+    </div>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
