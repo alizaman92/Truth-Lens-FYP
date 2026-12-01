@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+@import "./truthlens.css";
+
+html, body, #root { min-height: 100%; }
+body { margin: 0; background: #0B0A1A; }
+.vercel-app { width: 100%; max-width: 100%; min-height: 100vh; position: relative; isolation: isolate; overflow-x: clip; background: transparent; color: #fff; font-family: Inter,Arial,sans-serif; }
+.vercel-background { position: fixed; z-index: -2; inset: 0; pointer-events: none; background-color: #0B0A1A; background-image: radial-gradient(circle at 15% 50%,rgba(157,78,221,.08),transparent 40%),radial-gradient(circle at 85% 30%,rgba(0,180,255,.08),transparent 40%),linear-gradient(rgba(42,40,75,.2) 1px,transparent 1px),linear-gradient(90deg,rgba(42,40,75,.2) 1px,transparent 1px); background-size: 100% 100%,100% 100%,40px 40px,40px 40px; }
+.vercel-app header { visibility: visible !important; }
+.vercel-app .block-container { box-sizing: border-box; width: min(100% - 48px,1200px); margin: 0 auto; padding: 24px 0 54px !important; }
+.vercel-app .top-nav-wrapper { height: 58px; margin: 0 0 8px; }
+.vercel-app .logo-container { flex-shrink: 0; }
+.vercel-app .nav-links { flex-wrap: wrap; justify-content: flex-end; }
+.vercel-app .nav-links a { cursor: pointer; }
+.vercel-app .route-content { min-height: calc(100vh - 110px); animation: vercel-route-in .42s cubic-bezier(.65,0,.35,1) both; }
+.vercel-app .route-content.direction-previous { animation-name: vercel-route-back; }
+@keyframes vercel-route-in { from { opacity: .62; transform: translateX(46px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes vercel-route-back { from { opacity: .62; transform: translateX(-46px); } to { opacity: 1; transform: translateX(0); } }
+.vercel-app .home-frontpage { min-height: 405px; margin-top: 16px; margin-bottom: 32px; }
+.vercel-app .home-visual { flex: 0 0 410px; }
+.vercel-app .visual-shield { animation: shield-float 4.5s ease-in-out infinite; }
+.vercel-app .visual-shield svg .logo-eye-pupil { transform-box: fill-box; transform-origin: center; animation: vercel-eye-gaze 4.1s ease-in-out infinite; }
+@keyframes vercel-eye-gaze { 0%,14%,100% { transform: translate(0,0); } 24%,30% { transform: translate(-3px,1px); } 42%,48% { transform: translate(3px,-1px); } 60%,66% { transform: translate(0,-1px); } 78%,84% { transform: translate(-2px,1px); } }
+.vercel-app .news-tabs { display: flex; gap: 8px; border-bottom: 1px solid rgba(255,255,255,.12); }
+.vercel-app .news-tabs button { border: 0; border-bottom: 2px solid transparent; padding: 11px 16px; background: transparent; color: #A09EB5; font: 600 13px Inter,Arial,sans-serif; cursor: pointer; }
+.vercel-app .news-tabs button.selected { color: #D6AAFF; border-color: #C77DFF; }
+.vercel-app .news-input-panel { display: grid; gap: 10px; margin-top: 12px; padding: 17px; border: 1px solid rgba(157,78,221,.17); border-radius: 14px; background: rgba(16,15,32,.67); }
+.vercel-app .news-input-panel label { color: #E7E2EF; font-size: 12px; }
+.vercel-app .news-input-panel textarea,.vercel-app .news-input-panel input { width: 100%; border: 1px solid rgba(199,125,255,.22); border-radius: 10px; background: rgba(10,10,23,.76); color: #F4F0FA; font: 14px Inter,Arial,sans-serif; outline: none; }
+.vercel-app .news-input-panel textarea { min-height: 100px; resize: vertical; padding: 12px; }
+.vercel-app .news-input-panel input { height: 44px; padding: 0 12px; }
+.vercel-app .news-input-panel textarea:focus,.vercel-app .news-input-panel input:focus { border-color: rgba(199,125,255,.75); box-shadow: 0 0 0 1px rgba(199,125,255,.24); }
+.vercel-app .news-input-panel small { color: #9791A8; font-size: 11px; }
+.vercel-app .error-text { color: #FF8294 !important; }
+.vercel-app .primary-button,.vercel-app .secondary-button { display: inline-flex; align-items: center; justify-content: center; min-height: 42px; border: 0; border-radius: 9px; padding: 10px 18px; background: linear-gradient(90deg,#7B2CBF,#9D4EDD); color: #fff; font: 600 13px Inter,Arial,sans-serif; text-decoration: none; cursor: pointer; transition: filter .18s ease,transform .18s ease; }
+.vercel-app .primary-button:hover,.vercel-app .secondary-button:hover { filter: brightness(1.12); transform: translateY(-1px); }
+.vercel-app .primary-button:disabled { opacity: .48; cursor: not-allowed; transform: none; }
+.vercel-app .primary-button.full { width: 100%; }
+.vercel-app .secondary-button { border: 1px solid rgba(255,255,255,.16); background: rgba(35,33,50,.9); }
+.vercel-app .result-card { margin-top: 18px; padding: 20px; border: 1px solid rgba(157,132,255,.26); border-radius: 14px; color: #f5f2fc; }
+.vercel-app .result-top,.vercel-app .result-actions { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.vercel-app .result-subtitle,.vercel-app .result-meta { color: #A09EB5; font-size: 11px; line-height: 1.8; }
+.vercel-app .badge-fake,.vercel-app .badge-real { margin-top: 5px; color: #FFC16C; font-size: 15px; font-weight: 700; }
+.vercel-app .badge-real { color: #8EE7C6; }
+.vercel-app .result-score { display: flex; justify-content: space-between; margin: 18px 0 6px; color: #A09EB5; font-size: 11px; }
+.vercel-app .confidence-track,.vercel-app .media-meter { height: 7px; overflow: hidden; border-radius: 9px; background: #292744; }
+.vercel-app .confidence-track i { display: block; height: 100%; border-radius: inherit; background: linear-gradient(90deg,#704BFA,#47C5FF); }
+.vercel-app .result-example { margin-top: 20px; color: #A09EB5; font-size: 12px; }
+.vercel-app .result-example h3 { color: #EEE9F7; font-size: 14px; }
+.vercel-app .result-example div { padding: 14px; border: 1px solid #2A284B; border-radius: 9px; background: #15142B; color: #E0E0E0; }
+.vercel-app .result-example mark { border-radius: 4px; padding: 2px 4px; background: rgba(255,77,109,.3); color: #FF8A9D; }
+.vercel-app .result-actions { margin-top: 20px; }
+.vercel-app .upload-panel { margin: 10px 0; }
+.vercel-app .upload-label { display: block; margin: 0 0 7px; color: #E4DDF2; font-size: 12px; font-weight: 600; letter-spacing: .1px; }
+.vercel-app .upload-error { display: block; margin-top: 7px; color: #FF8294; font-size: 11px; }
+.vercel-app .upload-drop { position: relative; display: flex; align-items: center; gap: 16px; min-height: 72px; padding: 12px 16px; border: 1px solid rgba(157,132,255,.25); border-radius: 14px; background: rgba(20,19,42,.58); color: #E9E4F3; }
+.vercel-app .upload-drop.is-dragging { border-color: #A879FF; background: rgba(45,35,92,.32); }
+.vercel-app .upload-drop input { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; clip-path: inset(50%); }
+.vercel-app .upload-browse { display: inline-flex; flex: 0 0 auto; align-items: center; justify-content: center; min-height: 36px; padding: 0 14px; border: 1px solid rgba(167,133,255,.42); border-radius: 7px; background: linear-gradient(90deg,#53379E,#7047B7); color: #FFF; font-size: 12px; font-weight: 600; cursor: pointer; }
+.vercel-app .upload-browse:hover { border-color: rgba(199,164,255,.8); background: linear-gradient(90deg,#6947B7,#8256CD); }
+.vercel-app .upload-hint { display: flex; flex-direction: column; gap: 5px; color: #B7B2CB; font-size: 12px; }
+.vercel-app .upload-hint small { color: #918BA6; font-size: 10px; }
+.vercel-app .media-preview-grid { display: grid; grid-template-columns: minmax(0,1.15fr) minmax(0,.85fr); gap: 28px; align-items: start; min-width: 0; }
+.vercel-app .media-preview-grid > div { min-width: 0; max-width: 100%; }
+.vercel-app .uploaded-preview { box-sizing: border-box; display: block; width: 100%; max-width: 100%; height: auto; max-height: 420px; border: 1px solid rgba(157,132,255,.2); border-radius: 13px; object-fit: contain; background: #090915; }
+.vercel-app video.uploaded-preview { min-height: 180px; }
+.vercel-app .report-download { margin-top: 14px; }
+.vercel-app .home-tool-grid,.vercel-app .about-feature-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 16px; align-items: stretch; }
+.vercel-app .home-tool-column { display: flex; flex-direction: column; min-width: 0; height: 100%; }
+.vercel-app .home-tool-column .dark-card { box-sizing: border-box; height: auto !important; min-height: 230px !important; max-height: none !important; flex: 1 0 auto; padding: 18px; }
+.vercel-app .home-tool-column .card-icon { flex: 0 0 40px; width: 40px; height: 40px; margin-bottom: 14px; }
+.vercel-app .home-tool-column .card-title { margin-bottom: 8px; line-height: 1.25; }
+.vercel-app .home-tool-column .card-desc { flex: 1 0 auto; margin-bottom: 0; line-height: 1.55; }
+.vercel-app .home-tool-column .stButton { margin-top: 10px; }
+.vercel-app .home-tool-column .primary-button { width: 100%; }
+.vercel-app .home-step { padding: 10px; text-align: center; }
+.vercel-app .home-steps { display: grid; grid-template-columns: repeat(4,1fr); gap: 10px; }
+.vercel-app .home-step-number { display: flex; align-items: center; justify-content: center; width: 50px; height: 50px; margin: 0 auto 15px; border: 1px solid; border-radius: 50%; font-size: 20px; font-weight: 700; }
+.vercel-app .home-step h4 { margin: 0 0 10px; color: #F4F1FA; font-size: 14px; }
+.vercel-app .home-step p { color: #A09EB5; font-size: 11px; line-height: 1.6; }
+.vercel-app .about-feature-grid { margin-top: 14px; }
+.vercel-app .media-result-positive { border-color: rgba(142,231,198,.32); }
+.vercel-app .media-result-positive h2 span { color: #8EE7C6; }
+@media (max-width: 760px) {
+  .vercel-app .block-container { width: min(100% - 32px,1200px); padding-top: 14px !important; }
+  .vercel-app .top-nav-wrapper { height: auto; min-height: 58px; align-items: flex-start; gap: 10px; }
+  .vercel-app .logo-container { font-size: 17px; }
+  .vercel-app .logo-container svg { width: 31px; height: 31px; }
+  .vercel-app .nav-links { gap: 2px; }
+  .vercel-app .top-nav-wrapper .nav-links a.nav-item { padding: 7px 8px; font-size: 12px; }
+  .vercel-app .home-visual { flex-basis: 300px; width: 300px; transform: scale(.82); transform-origin: center right; margin-left: -24px; }
+  .vercel-app .media-preview-grid { grid-template-columns: minmax(0,1fr); gap: 12px; }
+  .vercel-app .media-preview-grid > div { width: 100%; min-width: 0; }
+  .vercel-app .uploaded-preview { max-height: min(55vh,420px); }
+  .vercel-app .media-file-card { box-sizing: border-box; min-width: 0; max-width: 100%; }
+  .vercel-app .media-file-card > div { min-width: 0; }
+  .vercel-app .media-helper { overflow-wrap: anywhere; }
+  .vercel-app .media-preview-grid .primary-button.full { box-sizing: border-box; max-width: 100%; }
+}
+@media (max-width: 560px) {
+  .vercel-app .top-nav-wrapper { flex-direction: column; }
+  .vercel-app .nav-links { width: 100%; justify-content: space-between; }
+  .vercel-app .top-nav-wrapper .nav-links a.nav-item { padding: 7px 6px; font-size: 10px; }
+  .vercel-app .home-frontpage { flex-direction: column; align-items: flex-start; padding: 26px 20px; }
+  .vercel-app .home-visual { display: grid; align-self: center; flex: 0 0 265px; width: 100%; max-width: 370px; height: 265px; margin: 3px auto -18px; transform: scale(.88); transform-origin: center; }
+  .vercel-app .home-frontpage .home-headline { font-size: 43px; }
+  .vercel-app .home-tool-grid,.vercel-app .about-feature-grid { grid-template-columns: 1fr; }
+  .vercel-app .home-tool { min-height: 175px; }
+  .vercel-app .home-steps { grid-template-columns: repeat(2,1fr); }
+  .vercel-app .news-hero { align-items: flex-start; }
+  .vercel-app .newspaper-art { display: none; }
+  .vercel-app .news-title { font-size: 38px; }
+  .vercel-app .result-top,.vercel-app .result-actions { align-items: stretch; flex-direction: column; }
+  .vercel-app .result-meta { text-align: left; }
+  .vercel-app .media-hero { flex-direction: row; align-items: center; padding: 12px 16px; gap: 5px; }
+  .vercel-app .media-hero h1 { font-size: 23px; letter-spacing: -.8px; }
+  .vercel-app .media-hero-copy > p { font-size: 10px; line-height: 1.45; }
+  .vercel-app .media-hero-art { display: grid; flex: 0 0 110px; width: 110px; height: 110px; transform: scale(.76); transform-origin: center; margin: 0 -15px 0 -10px; }
+  .vercel-app .media-tags span { font-size: 7px; }
+  .vercel-app .media-demo-note { align-items: flex-start; font-size: 10px; }
+}
+@media (max-width: 680px) {
+  .vercel-app .home-tool-grid { grid-template-columns: 1fr; gap: 12px; }
+  .vercel-app .home-tool-column .dark-card { min-height: 0 !important; }
+}
+@media (prefers-reduced-motion: reduce) { .vercel-app .route-content { animation-duration: .01ms; } }
+
+.vercel-app::before { z-index: -1; }
+.vercel-app .block-container { position: relative; z-index: 1; }
